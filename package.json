@@ -1,7 +1,7 @@
 {
   "name": "oni-ocfl",
-  "version": "1.8.2",
-  "description": "Oni ocfl tools",
+  "version": "2.0.0",
+  "description": "Oni corpus preparation tools: build RO-Crate directories for language data collections, ready for an Oni ingest script",
   "main": "index.js",
   "engines": {
     "node": ">=22"
@@ -22,7 +22,8 @@
   },
   "keywords": [
     "Oni",
-    "OCFL"
+    "RO-Crate",
+    "LDaCA"
   ],
   "author": "Moises Sacal",
   "license": "GPL-2.0-only",
@@ -39,15 +40,14 @@
     "mocha": "^11.4.0"
   },
   "dependencies": {
-    "@ocfl/ocfl-fs": "^0.4.0",
     "commander": "^14.0.0",
     "exceljs": "^4.4.0",
     "fs-extra": "^10.0.0",
     "lodash": "^4.17.21",
     "rimraf": "^6.0.1",
     "ro-crate": "^3.7.1",
-    "ro-crate-html-lite": "^0.0.7",
     "ro-crate-modes": "github:Language-Research-Technology/ro-crate-modes",
+    "ro-crate-static-site": "^0.0.9",
     "tmp": "^0.2.1",
     "winston": "^3.3.3"
   }
