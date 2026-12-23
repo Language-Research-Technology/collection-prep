@@ -110,5 +110,5 @@ coverage
 .env
 .idea
 .DS_Store
-!test-data/collector_ocfl/template
+!test-data/collector/template
 temp

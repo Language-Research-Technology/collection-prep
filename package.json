@@ -1,7 +1,7 @@
 {
-  "name": "oni-ocfl",
+  "name": "collection-prep",
   "version": "2.0.0",
-  "description": "Oni corpus preparation tools: build RO-Crate directories for language data collections, ready for an Oni ingest script",
+  "description": "Collection preparation tools: build RO-Crate directories for language data collections, ready for an Oni ingest script",
   "main": "index.js",
   "engines": {
     "node": ">=22"
@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Language-Research-Technology/oni-ocfl.git"
+    "url": "git+https://github.com/Language-Research-Technology/collection-prep.git"
   },
   "keywords": [
     "Oni",
@@ -28,9 +28,9 @@
   "author": "Moises Sacal",
   "license": "GPL-2.0-only",
   "bugs": {
-    "url": "https://github.com/Language-Research-Technology/oni-ocfl/issues"
+    "url": "https://github.com/Language-Research-Technology/collection-prep/issues"
   },
-  "homepage": "https://github.com/Language-Research-Technology/oni-ocfl#readme",
+  "homepage": "https://github.com/Language-Research-Technology/collection-prep#readme",
   "devDependencies": {
     "chai": "^4.3.6",
     "clean-jsdoc-theme": "^4.2.4",
